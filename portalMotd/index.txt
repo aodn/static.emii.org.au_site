@@ -1,9 +1,7 @@
 <h1>Announcement</h1>
 <div style="margin: 16px 0;">
-    Thank you for your continued use of the AODN portal. This legacy portal will continue to be available to provide functionality not yet in the new portal interface.
-    We are keen to hear your feedback on our new portal experience which will help us improve functionality, performance, and usability before full release.
-    (<a target="_blank" href="https://forms.office.com/pages/responsepage.aspx?id=VV3rFZEZvEaNp6slI03uCIbxNcrqZltDmWw3jsls7JBUMEJTRENHV1o4QzcyWUtKUzJZU1U2SDk1US4u&route=shorturl">Feedback form</a>)
+    The AODN Portal has officially migrated. Our new portal introduces a refreshed experience designed to make discovering, accessing, and using data easier and more efficient.
 </div>
-<div style="margin: 16px 0">
-The new Portal introduces a refreshed experience designed to make discovering, accessing, and using data easier and more efficient.
+<div style="margin: 16px 0;">
+    While this legacy portal remains temporarily available for features still being transitioned, please note that data here is no longer actively maintained and will become outdated over time. We encourage you to switch to the new portal for the most current datasets, and we welcome your thoughts via our <a target="_blank" href="https://forms.office.com/pages/responsepage.aspx?id=VV3rFZEZvEaNp6slI03uCIbxNcrqZltDmWw3jsls7JBUMEJTRENHV1o4QzcyWUtKUzJZU1U2SDk1US4u&route=shorturl">Feedback form</a> to help us continue improving the platform.
 </div>
